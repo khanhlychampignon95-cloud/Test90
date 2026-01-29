@@ -1,0 +1,689 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Medical English Test – Part 1 (1–30)</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+body{font-family:-apple-system,BlinkMacSystemFont,Arial;max-width:900px;margin:auto;padding:16px}
+.q{border-bottom:1px solid #ddd;padding:14px 0}
+label{display:block;padding:6px 0}
+.correct{color:#0a8a0a;font-weight:600}
+.wrong{color:#c00;font-weight:600}
+.exp{display:none;background:#eef6ff;padding:10px;margin-top:8px;border-left:4px solid #0a84ff}
+</style>
+<script>
+function choose(q,sel,ans){
+  document.querySelectorAll('input[name="q'+q+'"]').forEach(r=>r.disabled=true);
+  let selLabel=document.getElementById('l_'+q+'_'+sel);
+  selLabel.classList.add(sel===ans?'correct':'wrong');
+  let corLabel=document.getElementById('l_'+q+'_'+ans);
+  if(corLabel) corLabel.classList.add('correct');
+  document.getElementById('exp_'+q).style.display='block';
+}
+</script>
+</head>
+<body>
+<h2>Medical English Test – Part 1 (1–30)</h2>
+
+<div class='q'><b>Câu 1. Choose the correct passive form: “The nurse ______ the patient’s pulse.”</b>
+
+<label id="l_1_A">
+<input type="radio" name="q1" onclick="choose(1,'A','D')">
+A. monitored
+</label>
+
+<label id="l_1_B">
+<input type="radio" name="q1" onclick="choose(1,'B','D')">
+B. was monitored
+</label>
+
+<label id="l_1_C">
+<input type="radio" name="q1" onclick="choose(1,'C','D')">
+C. has been monitored
+</label>
+
+<label id="l_1_D">
+<input type="radio" name="q1" onclick="choose(1,'D','D')">
+D. is monitored
+</label>
+<div class='exp' id='exp_1'><b>Đáp án đúng:</b> D<br>Câu ở thể bị động, hành động đo mạch là thường quy nên dùng hiện tại đơn bị động: is + V3. </div></div>
+<div class='q'><b>Câu 2. Inflammation of the stomach is known as:</b>
+
+<label id="l_2_A">
+<input type="radio" name="q2" onclick="choose(2,'A','D')">
+A. Hepatitis
+</label>
+
+<label id="l_2_B">
+<input type="radio" name="q2" onclick="choose(2,'B','D')">
+B. Nephritis
+</label>
+
+<label id="l_2_C">
+<input type="radio" name="q2" onclick="choose(2,'C','D')">
+C. Carditis
+</label>
+
+<label id="l_2_D">
+<input type="radio" name="q2" onclick="choose(2,'D','D')">
+D. Gastritis
+</label>
+<div class='exp' id='exp_2'><b>Đáp án đúng:</b> D<br>gastr- nghĩa là dạ dày, -itis nghĩa là viêm nên gastritis là viêm dạ dày. </div></div>
+<div class='q'><b>Câu 3. To “soothe” a patient’s pain means to:</b>
+
+<label id="l_3_A">
+<input type="radio" name="q3" onclick="choose(3,'A','A')">
+A. Relieve or ease it
+</label>
+
+<label id="l_3_B">
+<input type="radio" name="q3" onclick="choose(3,'B','A')">
+B. Measure it
+</label>
+
+<label id="l_3_C">
+<input type="radio" name="q3" onclick="choose(3,'C','A')">
+C. Diagnose it
+</label>
+
+<label id="l_3_D">
+<input type="radio" name="q3" onclick="choose(3,'D','A')">
+D. Increase it
+</label>
+<div class='exp' id='exp_3'><b>Đáp án đúng:</b> A<br>Soothe nghĩa là làm dịu, giảm bớt đau hoặc khó chịu. </div></div>
+<div class='q'><b>Câu 4. Choose the correct preposition: “She is recovering ______ the flu.”</b>
+
+<label id="l_4_A">
+<input type="radio" name="q4" onclick="choose(4,'A','D')">
+A. by
+</label>
+
+<label id="l_4_B">
+<input type="radio" name="q4" onclick="choose(4,'B','D')">
+B. of
+</label>
+
+<label id="l_4_C">
+<input type="radio" name="q4" onclick="choose(4,'C','D')">
+C. with
+</label>
+
+<label id="l_4_D">
+<input type="radio" name="q4" onclick="choose(4,'D','D')">
+D. from
+</label>
+<div class='exp' id='exp_4'><b>Đáp án đúng:</b> D<br>Cụm cố định recover from dùng cho bệnh tật. </div></div>
+<div class='q'><b>Câu 5. “Syncope” is the medical term for:</b>
+
+<label id="l_5_A">
+<input type="radio" name="q5" onclick="choose(5,'A','D')">
+A. Vomiting
+</label>
+
+<label id="l_5_B">
+<input type="radio" name="q5" onclick="choose(5,'B','D')">
+B. Sweating
+</label>
+
+<label id="l_5_C">
+<input type="radio" name="q5" onclick="choose(5,'C','D')">
+C. Coughing
+</label>
+
+<label id="l_5_D">
+<input type="radio" name="q5" onclick="choose(5,'D','D')">
+D. Fainting
+</label>
+<div class='exp' id='exp_5'><b>Đáp án đúng:</b> D<br>Syncope là ngất, mất ý thức tạm thời do giảm tưới máu não. </div></div>
+<div class='q'><b>Câu 6. “Hemoptysis” refers to:</b>
+
+<label id="l_6_A">
+<input type="radio" name="q6" onclick="choose(6,'A','C')">
+A. Bleeding from the nose
+</label>
+
+<label id="l_6_B">
+<input type="radio" name="q6" onclick="choose(6,'B','C')">
+B. Bleeding from the ear
+</label>
+
+<label id="l_6_C">
+<input type="radio" name="q6" onclick="choose(6,'C','C')">
+C. Spitting up blood
+</label>
+
+<label id="l_6_D">
+<input type="radio" name="q6" onclick="choose(6,'D','C')">
+D. Vomiting food
+</label>
+<div class='exp' id='exp_6'><b>Đáp án đúng:</b> C<br>Hemo- là máu, -ptysis là khạc nên hemoptysis là ho hoặc khạc ra máu. </div></div>
+<div class='q'><b>Câu 7. The patient ______ (faint) when he saw the needle.</b>
+
+<label id="l_7_A">
+<input type="radio" name="q7" onclick="choose(7,'A','C')">
+A. fainting
+</label>
+
+<label id="l_7_B">
+<input type="radio" name="q7" onclick="choose(7,'B','C')">
+B. has fainted
+</label>
+
+<label id="l_7_C">
+<input type="radio" name="q7" onclick="choose(7,'C','C')">
+C. fainted
+</label>
+
+<label id="l_7_D">
+<input type="radio" name="q7" onclick="choose(7,'D','C')">
+D. faint
+</label>
+<div class='exp' id='exp_7'><b>Đáp án đúng:</b> C<br>Hành động xảy ra và kết thúc trong quá khứ nên dùng quá khứ đơn. </div></div>
+<div class='q'><b>Câu 8. The nurse ______ the injection.</b>
+
+<label id="l_8_A">
+<input type="radio" name="q8" onclick="choose(8,'A','C')">
+A. diagnosed
+</label>
+
+<label id="l_8_B">
+<input type="radio" name="q8" onclick="choose(8,'B','C')">
+B. prescribed
+</label>
+
+<label id="l_8_C">
+<input type="radio" name="q8" onclick="choose(8,'C','C')">
+C. administered
+</label>
+
+<label id="l_8_D">
+<input type="radio" name="q8" onclick="choose(8,'D','C')">
+D. dispensed
+</label>
+<div class='exp' id='exp_8'><b>Đáp án đúng:</b> C<br>Administer dùng cho hành động cho thuốc hoặc tiêm thuốc của điều dưỡng. </div></div>
+<div class='q'><b>Câu 9. The wound healed ______.</b>
+
+<label id="l_9_A">
+<input type="radio" name="q9" onclick="choose(9,'A','A')">
+A. quickly
+</label>
+
+<label id="l_9_B">
+<input type="radio" name="q9" onclick="choose(9,'B','A')">
+B. quick
+</label>
+
+<label id="l_9_C">
+<input type="radio" name="q9" onclick="choose(9,'C','A')">
+C. quickest
+</label>
+
+<label id="l_9_D">
+<input type="radio" name="q9" onclick="choose(9,'D','A')">
+D. quicker
+</label>
+<div class='exp' id='exp_9'><b>Đáp án đúng:</b> A<br>Động từ healed cần trạng từ bổ nghĩa nên dùng quickly. </div></div>
+<div class='q'><b>Câu 10. The “epidermis” is the:</b>
+
+<label id="l_10_A">
+<input type="radio" name="q10" onclick="choose(10,'A','A')">
+A. Outer layer of the skin
+</label>
+
+<label id="l_10_B">
+<input type="radio" name="q10" onclick="choose(10,'B','A')">
+B. Fatty layer under the skin
+</label>
+
+<label id="l_10_C">
+<input type="radio" name="q10" onclick="choose(10,'C','A')">
+C. Middle layer of the skin
+</label>
+
+<label id="l_10_D">
+<input type="radio" name="q10" onclick="choose(10,'D','A')">
+D. Muscle layer
+</label>
+<div class='exp' id='exp_10'><b>Đáp án đúng:</b> A<br>Epidermis là biểu bì, lớp ngoài cùng của da. </div></div>
+<div class='q'><b>Câu 11. The “umbilicus” is commonly referred to as the:</b>
+
+<label id="l_11_A">
+<input type="radio" name="q11" onclick="choose(11,'A','B')">
+A. Groin
+</label>
+
+<label id="l_11_B">
+<input type="radio" name="q11" onclick="choose(11,'B','B')">
+B. Belly button
+</label>
+
+<label id="l_11_C">
+<input type="radio" name="q11" onclick="choose(11,'C','B')">
+C. Buttock
+</label>
+
+<label id="l_11_D">
+<input type="radio" name="q11" onclick="choose(11,'D','B')">
+D. Armpit
+</label>
+<div class='exp' id='exp_11'><b>Đáp án đúng:</b> B<br>Umbilicus là rốn. </div></div>
+<div class='q'><b>Câu 12. “Gingivitis” involves inflammation of the:</b>
+
+<label id="l_12_A">
+<input type="radio" name="q12" onclick="choose(12,'A','A')">
+A. Gums
+</label>
+
+<label id="l_12_B">
+<input type="radio" name="q12" onclick="choose(12,'B','A')">
+B. Lips
+</label>
+
+<label id="l_12_C">
+<input type="radio" name="q12" onclick="choose(12,'C','A')">
+C. Tongue
+</label>
+
+<label id="l_12_D">
+<input type="radio" name="q12" onclick="choose(12,'D','A')">
+D. Throat
+</label>
+<div class='exp' id='exp_12'><b>Đáp án đúng:</b> A<br>Gingiva nghĩa là lợi nên gingivitis là viêm lợi. </div></div>
+<div class='q'><b>Câu 13. A “myocardial infarction” is commonly known as a:</b>
+
+<label id="l_13_A">
+<input type="radio" name="q13" onclick="choose(13,'A','D')">
+A. Seizure
+</label>
+
+<label id="l_13_B">
+<input type="radio" name="q13" onclick="choose(13,'B','D')">
+B. Kidney failure
+</label>
+
+<label id="l_13_C">
+<input type="radio" name="q13" onclick="choose(13,'C','D')">
+C. Stroke
+</label>
+
+<label id="l_13_D">
+<input type="radio" name="q13" onclick="choose(13,'D','D')">
+D. Heart attack
+</label>
+<div class='exp' id='exp_13'><b>Đáp án đúng:</b> D<br>Myocardial infarction là nhồi máu cơ tim. </div></div>
+<div class='q'><b>Câu 14. When taking a “social history,” a doctor asks about:</b>
+
+<label id="l_14_A">
+<input type="radio" name="q14" onclick="choose(14,'A','C')">
+A. Past surgeries
+</label>
+
+<label id="l_14_B">
+<input type="radio" name="q14" onclick="choose(14,'B','C')">
+B. Current medications
+</label>
+
+<label id="l_14_C">
+<input type="radio" name="q14" onclick="choose(14,'C','C')">
+C. Lifestyle habits like smoking and alcohol
+</label>
+
+<label id="l_14_D">
+<input type="radio" name="q14" onclick="choose(14,'D','C')">
+D. Family diseases
+</label>
+<div class='exp' id='exp_14'><b>Đáp án đúng:</b> C<br>Social history tập trung vào lối sống như hút thuốc, rượu bia, nghề nghiệp. </div></div>
+<div class='q'><b>Câu 15. A “nosocomial infection” is one that is:</b>
+
+<label id="l_15_A">
+<input type="radio" name="q15" onclick="choose(15,'A','A')">
+A. Acquired in a hospital
+</label>
+
+<label id="l_15_B">
+<input type="radio" name="q15" onclick="choose(15,'B','A')">
+B. Caused by poor diet
+</label>
+
+<label id="l_15_C">
+<input type="radio" name="q15" onclick="choose(15,'C','A')">
+C. Genetic
+</label>
+
+<label id="l_15_D">
+<input type="radio" name="q15" onclick="choose(15,'D','A')">
+D. Transmitted by animals
+</label>
+<div class='exp' id='exp_15'><b>Đáp án đúng:</b> A<br>Nosocomial nghĩa là nhiễm trùng mắc phải trong bệnh viện. </div></div>
+<div class='q'><b>Câu 16. Which term refers to “painful urination”?</b>
+
+<label id="l_16_A">
+<input type="radio" name="q16" onclick="choose(16,'A','B')">
+A. Anuria
+</label>
+
+<label id="l_16_B">
+<input type="radio" name="q16" onclick="choose(16,'B','B')">
+B. Dysuria
+</label>
+
+<label id="l_16_C">
+<input type="radio" name="q16" onclick="choose(16,'C','B')">
+C. Nocturia
+</label>
+
+<label id="l_16_D">
+<input type="radio" name="q16" onclick="choose(16,'D','B')">
+D. Polyuria
+</label>
+<div class='exp' id='exp_16'><b>Đáp án đúng:</b> B<br>Dys- nghĩa là đau hoặc bất thường, -uria là tiểu tiện nên dysuria là tiểu đau. </div></div>
+<div class='q'><b>Câu 17. “Phlebotomy” is the procedure of:</b>
+
+<label id="l_17_A">
+<input type="radio" name="q17" onclick="choose(17,'A','B')">
+A. Removing a cyst
+</label>
+
+<label id="l_17_B">
+<input type="radio" name="q17" onclick="choose(17,'B','B')">
+B. Drawing blood from a vein
+</label>
+
+<label id="l_17_C">
+<input type="radio" name="q17" onclick="choose(17,'C','B')">
+C. Examining the throat
+</label>
+
+<label id="l_17_D">
+<input type="radio" name="q17" onclick="choose(17,'D','B')">
+D. Taking an X-ray
+</label>
+<div class='exp' id='exp_17'><b>Đáp án đúng:</b> B<br>Phleb- là tĩnh mạch, -tomy là rạch nên phlebotomy là lấy máu tĩnh mạch. </div></div>
+<div class='q'><b>Câu 18. To ask about pain intensity, a doctor might say:</b>
+
+<label id="l_18_A">
+<input type="radio" name="q18" onclick="choose(18,'A','D')">
+A. Tell me your pain
+</label>
+
+<label id="l_18_B">
+<input type="radio" name="q18" onclick="choose(18,'B','D')">
+B. Is the pain big?
+</label>
+
+<label id="l_18_C">
+<input type="radio" name="q18" onclick="choose(18,'C','D')">
+C. Do you have pain?
+</label>
+
+<label id="l_18_D">
+<input type="radio" name="q18" onclick="choose(18,'D','D')">
+D. On a scale of 1 to 10, how bad is the pain?
+</label>
+<div class='exp' id='exp_18'><b>Đáp án đúng:</b> D<br>Đây là câu hỏi chuẩn lâm sàng dùng thang điểm đau. </div></div>
+<div class='q'><b>Câu 19. The instruments must be ______ before the surgery.</b>
+
+<label id="l_19_A">
+<input type="radio" name="q19" onclick="choose(19,'A','A')">
+A. sterilized
+</label>
+
+<label id="l_19_B">
+<input type="radio" name="q19" onclick="choose(19,'B','A')">
+B. sterilizes
+</label>
+
+<label id="l_19_C">
+<input type="radio" name="q19" onclick="choose(19,'C','A')">
+C. sterilizing
+</label>
+
+<label id="l_19_D">
+<input type="radio" name="q19" onclick="choose(19,'D','A')">
+D. sterilize
+</label>
+<div class='exp' id='exp_19'><b>Đáp án đúng:</b> A<br>Sau must be dùng động từ ở dạng quá khứ phân từ. </div></div>
+<div class='q'><b>Câu 20. The patient ______ from a severe headache since yesterday.</b>
+
+<label id="l_20_A">
+<input type="radio" name="q20" onclick="choose(20,'A','B')">
+A. is suffering
+</label>
+
+<label id="l_20_B">
+<input type="radio" name="q20" onclick="choose(20,'B','B')">
+B. has suffered
+</label>
+
+<label id="l_20_C">
+<input type="radio" name="q20" onclick="choose(20,'C','B')">
+C. suffer
+</label>
+
+<label id="l_20_D">
+<input type="radio" name="q20" onclick="choose(20,'D','B')">
+D. suffers
+</label>
+<div class='exp' id='exp_20'><b>Đáp án đúng:</b> B<br>Since yesterday yêu cầu thì hiện tại hoàn thành. </div></div>
+<div class='q'><b>Câu 21. “Auscultation” involves:</b>
+
+<label id="l_21_A">
+<input type="radio" name="q21" onclick="choose(21,'A','A')">
+A. Listening to body sounds
+</label>
+
+<label id="l_21_B">
+<input type="radio" name="q21" onclick="choose(21,'B','A')">
+B. Feeling body parts
+</label>
+
+<label id="l_21_C">
+<input type="radio" name="q21" onclick="choose(21,'C','A')">
+C. Visual inspection
+</label>
+
+<label id="l_21_D">
+<input type="radio" name="q21" onclick="choose(21,'D','A')">
+D. Measuring height
+</label>
+<div class='exp' id='exp_21'><b>Đáp án đúng:</b> A<br>Auscultation là nghe các âm trong cơ thể như tim, phổi bằng ống nghe. </div></div>
+<div class='q'><b>Câu 22. The opposite of “acute” is:</b>
+
+<label id="l_22_A">
+<input type="radio" name="q22" onclick="choose(22,'A','A')">
+A. Chronic
+</label>
+
+<label id="l_22_B">
+<input type="radio" name="q22" onclick="choose(22,'B','A')">
+B. Mild
+</label>
+
+<label id="l_22_C">
+<input type="radio" name="q22" onclick="choose(22,'C','A')">
+C. Sudden
+</label>
+
+<label id="l_22_D">
+<input type="radio" name="q22" onclick="choose(22,'D','A')">
+D. Severe
+</label>
+<div class='exp' id='exp_22'><b>Đáp án đúng:</b> A<br>Acute là cấp tính, chronic là mạn tính kéo dài. </div></div>
+<div class='q'><b>Câu 23. “Anorexia” describes a patient who has:</b>
+
+<label id="l_23_A">
+<input type="radio" name="q23" onclick="choose(23,'A','A')">
+A. Lost their appetite
+</label>
+
+<label id="l_23_B">
+<input type="radio" name="q23" onclick="choose(23,'B','A')">
+B. Stomach pain
+</label>
+
+<label id="l_23_C">
+<input type="radio" name="q23" onclick="choose(23,'C','A')">
+C. Difficulty swallowing
+</label>
+
+<label id="l_23_D">
+<input type="radio" name="q23" onclick="choose(23,'D','A')">
+D. Excessive hunger
+</label>
+<div class='exp' id='exp_23'><b>Đáp án đúng:</b> A<br>Anorexia nghĩa là chán ăn hoặc mất cảm giác thèm ăn. </div></div>
+<div class='q'><b>Câu 24. A “biopsy” involves:</b>
+
+<label id="l_24_A">
+<input type="radio" name="q24" onclick="choose(24,'A','A')">
+A. Removing tissue for examination
+</label>
+
+<label id="l_24_B">
+<input type="radio" name="q24" onclick="choose(24,'B','A')">
+B. Measuring blood pressure
+</label>
+
+<label id="l_24_C">
+<input type="radio" name="q24" onclick="choose(24,'C','A')">
+C. Taking a pulse
+</label>
+
+<label id="l_24_D">
+<input type="radio" name="q24" onclick="choose(24,'D','A')">
+D. Injecting a vaccine
+</label>
+<div class='exp' id='exp_24'><b>Đáp án đúng:</b> A<br>Biopsy là lấy một mẩu mô để xét nghiệm chẩn đoán bệnh. </div></div>
+<div class='q'><b>Câu 25. If a patient is “febrile,” they have:</b>
+
+<label id="l_25_A">
+<input type="radio" name="q25" onclick="choose(25,'A','D')">
+A. A cough
+</label>
+
+<label id="l_25_B">
+<input type="radio" name="q25" onclick="choose(25,'B','D')">
+B. A fracture
+</label>
+
+<label id="l_25_C">
+<input type="radio" name="q25" onclick="choose(25,'C','D')">
+C. A rash
+</label>
+
+<label id="l_25_D">
+<input type="radio" name="q25" onclick="choose(25,'D','D')">
+D. A fever
+</label>
+<div class='exp' id='exp_25'><b>Đáp án đúng:</b> D<br>Febrile nghĩa là có sốt. </div></div>
+<div class='q'><b>Câu 26. They have made a full ______.</b>
+
+<label id="l_26_A">
+<input type="radio" name="q26" onclick="choose(26,'A','D')">
+A. recovering
+</label>
+
+<label id="l_26_B">
+<input type="radio" name="q26" onclick="choose(26,'B','D')">
+B. recovered
+</label>
+
+<label id="l_26_C">
+<input type="radio" name="q26" onclick="choose(26,'C','D')">
+C. recoverment
+</label>
+
+<label id="l_26_D">
+<input type="radio" name="q26" onclick="choose(26,'D','D')">
+D. recovery
+</label>
+<div class='exp' id='exp_26'><b>Đáp án đúng:</b> D<br>Cụm cố định là make a full recovery. </div></div>
+<div class='q'><b>Câu 27. A patient with “dysuria” is experiencing:</b>
+
+<label id="l_27_A">
+<input type="radio" name="q27" onclick="choose(27,'A','C')">
+A. Frequent urination
+</label>
+
+<label id="l_27_B">
+<input type="radio" name="q27" onclick="choose(27,'B','C')">
+B. Blood in the urine
+</label>
+
+<label id="l_27_C">
+<input type="radio" name="q27" onclick="choose(27,'C','C')">
+C. Painful urination
+</label>
+
+<label id="l_27_D">
+<input type="radio" name="q27" onclick="choose(27,'D','C')">
+D. No urination
+</label>
+<div class='exp' id='exp_27'><b>Đáp án đúng:</b> C<br>Dysuria nghĩa là tiểu đau hoặc tiểu buốt. </div></div>
+<div class='q'><b>Câu 28. Select the correct noun form: “The ______ (remove) of the stitches is scheduled for tomorrow.”</b>
+
+<label id="l_28_A">
+<input type="radio" name="q28" onclick="choose(28,'A','B')">
+A. removement
+</label>
+
+<label id="l_28_B">
+<input type="radio" name="q28" onclick="choose(28,'B','B')">
+B. removal
+</label>
+
+<label id="l_28_C">
+<input type="radio" name="q28" onclick="choose(28,'C','B')">
+C. remover
+</label>
+
+<label id="l_28_D">
+<input type="radio" name="q28" onclick="choose(28,'D','B')">
+D. removing
+</label>
+<div class='exp' id='exp_28'><b>Đáp án đúng:</b> B<br>Danh từ đúng của remove là removal. </div></div>
+<div class='q'><b>Câu 29. “Otitis media” is an inflammation of the:</b>
+
+<label id="l_29_A">
+<input type="radio" name="q29" onclick="choose(29,'A','B')">
+A. Eardrum
+</label>
+
+<label id="l_29_B">
+<input type="radio" name="q29" onclick="choose(29,'B','B')">
+B. Middle ear
+</label>
+
+<label id="l_29_C">
+<input type="radio" name="q29" onclick="choose(29,'C','B')">
+C. Outer ear
+</label>
+
+<label id="l_29_D">
+<input type="radio" name="q29" onclick="choose(29,'D','B')">
+D. Inner ear
+</label>
+<div class='exp' id='exp_29'><b>Đáp án đúng:</b> B<br>Otitis media là viêm tai giữa, không phải tai ngoài hay tai trong. </div></div>
+<div class='q'><b>Câu 30. A “malignant” tumor is one that:</b>
+
+<label id="l_30_A">
+<input type="radio" name="q30" onclick="choose(30,'A','D')">
+A. Is harmless
+</label>
+
+<label id="l_30_B">
+<input type="radio" name="q30" onclick="choose(30,'B','D')">
+B. Is non-cancerous
+</label>
+
+<label id="l_30_C">
+<input type="radio" name="q30" onclick="choose(30,'C','D')">
+C. Does not spread
+</label>
+
+<label id="l_30_D">
+<input type="radio" name="q30" onclick="choose(30,'D','D')">
+D. Is cancerous
+</label>
+<div class='exp' id='exp_30'><b>Đáp án đúng:</b> D<br>Malignant nghĩa là ác tính, có khả năng xâm lấn và di căn. </div></div>
+</body></html>

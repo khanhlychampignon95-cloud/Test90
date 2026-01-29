@@ -1,0 +1,689 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Medical English Test – Part 2 (31–60)</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+body{font-family:-apple-system,BlinkMacSystemFont,Arial;max-width:900px;margin:auto;padding:16px}
+.q{border-bottom:1px solid #ddd;padding:14px 0}
+label{display:block;padding:6px 0}
+.correct{color:#0a8a0a;font-weight:600}
+.wrong{color:#c00;font-weight:600}
+.exp{display:none;background:#eef6ff;padding:10px;margin-top:8px;border-left:4px solid #0a84ff}
+</style>
+<script>
+function choose(q,sel,ans){
+  document.querySelectorAll('input[name="q'+q+'"]').forEach(r=>r.disabled=true);
+  let selLabel=document.getElementById('l_'+q+'_'+sel);
+  selLabel.classList.add(sel===ans?'correct':'wrong');
+  let corLabel=document.getElementById('l_'+q+'_'+ans);
+  if(corLabel) corLabel.classList.add('correct');
+  document.getElementById('exp_'+q).style.display='block';
+}
+</script>
+</head>
+<body>
+<h2>Medical English Test – Part 2 (31–60)</h2>
+
+<div class='q'><b>Câu 31. “Necrosis” refers to:</b>
+
+<label id="l_1_A">
+<input type="radio" name="q1" onclick="choose(1,'A','C')">
+A. Tissue growth
+</label>
+
+<label id="l_1_B">
+<input type="radio" name="q1" onclick="choose(1,'B','C')">
+B. Tissue infection
+</label>
+
+<label id="l_1_C">
+<input type="radio" name="q1" onclick="choose(1,'C','C')">
+C. Tissue death
+</label>
+
+<label id="l_1_D">
+<input type="radio" name="q1" onclick="choose(1,'D','C')">
+D. Tissue repair
+</label>
+<div class='exp' id='exp_1'><b>Đáp án đúng:</b> C<br>Necrosis nghĩa là hoại tử mô. </div></div>
+<div class='q'><b>Câu 32. “Jaundice” involves a yellow discoloration caused by high levels of:</b>
+
+<label id="l_2_A">
+<input type="radio" name="q2" onclick="choose(2,'A','B')">
+A. Hemoglobin
+</label>
+
+<label id="l_2_B">
+<input type="radio" name="q2" onclick="choose(2,'B','B')">
+B. Bilirubin
+</label>
+
+<label id="l_2_C">
+<input type="radio" name="q2" onclick="choose(2,'C','B')">
+C. Calcium
+</label>
+
+<label id="l_2_D">
+<input type="radio" name="q2" onclick="choose(2,'D','B')">
+D. Glucose
+</label>
+<div class='exp' id='exp_2'><b>Đáp án đúng:</b> B<br>Bilirubin tăng cao gây vàng da và vàng mắt. </div></div>
+<div class='q'><b>Câu 33. “Sublingual” administration means placing medication:</b>
+
+<label id="l_3_A">
+<input type="radio" name="q3" onclick="choose(3,'A','B')">
+A. Inside the cheek
+</label>
+
+<label id="l_3_B">
+<input type="radio" name="q3" onclick="choose(3,'B','B')">
+B. Under the tongue
+</label>
+
+<label id="l_3_C">
+<input type="radio" name="q3" onclick="choose(3,'C','B')">
+C. On the skin
+</label>
+
+<label id="l_3_D">
+<input type="radio" name="q3" onclick="choose(3,'D','B')">
+D. Into a muscle
+</label>
+<div class='exp' id='exp_3'><b>Đáp án đúng:</b> B<br>Sub nghĩa là dưới, lingual là lưỡi nên sublingual là dưới lưỡi. </div></div>
+<div class='q'><b>Câu 34. “Cryosurgery” uses ______ to destroy tissue.</b>
+
+<label id="l_4_A">
+<input type="radio" name="q4" onclick="choose(4,'A','D')">
+A. Heat
+</label>
+
+<label id="l_4_B">
+<input type="radio" name="q4" onclick="choose(4,'B','D')">
+B. Radiation
+</label>
+
+<label id="l_4_C">
+<input type="radio" name="q4" onclick="choose(4,'C','D')">
+C. Laser
+</label>
+
+<label id="l_4_D">
+<input type="radio" name="q4" onclick="choose(4,'D','D')">
+D. Extreme cold
+</label>
+<div class='exp' id='exp_4'><b>Đáp án đúng:</b> D<br>Cryo nghĩa là lạnh nên cryosurgery là phẫu thuật bằng lạnh sâu. </div></div>
+<div class='q'><b>Câu 35. “Amniocentesis” involves puncture of the:</b>
+
+<label id="l_5_A">
+<input type="radio" name="q5" onclick="choose(5,'A','D')">
+A. Lung
+</label>
+
+<label id="l_5_B">
+<input type="radio" name="q5" onclick="choose(5,'B','D')">
+B. Abdominal wall
+</label>
+
+<label id="l_5_C">
+<input type="radio" name="q5" onclick="choose(5,'C','D')">
+C. Bladder
+</label>
+
+<label id="l_5_D">
+<input type="radio" name="q5" onclick="choose(5,'D','D')">
+D. Amniotic sac
+</label>
+<div class='exp' id='exp_5'><b>Đáp án đúng:</b> D<br>Amnio là ối, centesis là chọc hút nên amniocentesis là chọc ối. </div></div>
+<div class='q'><b>Câu 36. You should ______ smoking to improve lung function.</b>
+
+<label id="l_6_A">
+<input type="radio" name="q6" onclick="choose(6,'A','D')">
+A. give in
+</label>
+
+<label id="l_6_B">
+<input type="radio" name="q6" onclick="choose(6,'B','D')">
+B. give out
+</label>
+
+<label id="l_6_C">
+<input type="radio" name="q6" onclick="choose(6,'C','D')">
+C. give off
+</label>
+
+<label id="l_6_D">
+<input type="radio" name="q6" onclick="choose(6,'D','D')">
+D. give up
+</label>
+<div class='exp' id='exp_6'><b>Đáp án đúng:</b> D<br>Give up nghĩa là từ bỏ thói quen xấu như hút thuốc. </div></div>
+<div class='q'><b>Câu 37. If a tumor is “benign,” it is:</b>
+
+<label id="l_7_A">
+<input type="radio" name="q7" onclick="choose(7,'A','B')">
+A. Spreading
+</label>
+
+<label id="l_7_B">
+<input type="radio" name="q7" onclick="choose(7,'B','B')">
+B. Non-cancerous
+</label>
+
+<label id="l_7_C">
+<input type="radio" name="q7" onclick="choose(7,'C','B')">
+C. Fatal
+</label>
+
+<label id="l_7_D">
+<input type="radio" name="q7" onclick="choose(7,'D','B')">
+D. Malignant
+</label>
+<div class='exp' id='exp_7'><b>Đáp án đúng:</b> B<br>Benign là lành tính, không phải ung thư. </div></div>
+<div class='q'><b>Câu 38. The noun form of “diagnose” is:</b>
+
+<label id="l_8_A">
+<input type="radio" name="q8" onclick="choose(8,'A','C')">
+A. Diagnostic
+</label>
+
+<label id="l_8_B">
+<input type="radio" name="q8" onclick="choose(8,'B','C')">
+B. Diagnosing
+</label>
+
+<label id="l_8_C">
+<input type="radio" name="q8" onclick="choose(8,'C','C')">
+C. Diagnosis
+</label>
+
+<label id="l_8_D">
+<input type="radio" name="q8" onclick="choose(8,'D','C')">
+D. Diagnostician
+</label>
+<div class='exp' id='exp_8'><b>Đáp án đúng:</b> C<br>Diagnose là động từ, diagnosis là danh từ chỉ chẩn đoán. </div></div>
+<div class='q'><b>Câu 39. A “nosocomial” infection is:</b>
+
+<label id="l_9_A">
+<input type="radio" name="q9" onclick="choose(9,'A','C')">
+A. Viral
+</label>
+
+<label id="l_9_B">
+<input type="radio" name="q9" onclick="choose(9,'B','C')">
+B. Bacterial
+</label>
+
+<label id="l_9_C">
+<input type="radio" name="q9" onclick="choose(9,'C','C')">
+C. Hospital-acquired
+</label>
+
+<label id="l_9_D">
+<input type="radio" name="q9" onclick="choose(9,'D','C')">
+D. Fungal
+</label>
+<div class='exp' id='exp_9'><b>Đáp án đúng:</b> C<br>Nosocomial nghĩa là mắc phải trong bệnh viện, không nói về loại vi khuẩn. </div></div>
+<div class='q'><b>Câu 40. Which abbreviation means “four times a day”?</b>
+
+<label id="l_10_A">
+<input type="radio" name="q10" onclick="choose(10,'A','B')">
+A. p.r.n.
+</label>
+
+<label id="l_10_B">
+<input type="radio" name="q10" onclick="choose(10,'B','B')">
+B. q.i.d.
+</label>
+
+<label id="l_10_C">
+<input type="radio" name="q10" onclick="choose(10,'C','B')">
+C. b.i.d.
+</label>
+
+<label id="l_10_D">
+<input type="radio" name="q10" onclick="choose(10,'D','B')">
+D. t.i.d.
+</label>
+<div class='exp' id='exp_10'><b>Đáp án đúng:</b> B<br>q.i.d. là viết tắt Latin quater in die nghĩa là 4 lần mỗi ngày. </div></div>
+<div class='q'><b>Câu 41. “Glaucoma” is characterized by:</b>
+
+<label id="l_11_A">
+<input type="radio" name="q11" onclick="choose(11,'A','C')">
+A. Infection of the eyelid
+</label>
+
+<label id="l_11_B">
+<input type="radio" name="q11" onclick="choose(11,'B','C')">
+B. Clouding of the lens
+</label>
+
+<label id="l_11_C">
+<input type="radio" name="q11" onclick="choose(11,'C','C')">
+C. Increased intraocular pressure
+</label>
+
+<label id="l_11_D">
+<input type="radio" name="q11" onclick="choose(11,'D','C')">
+D. Detached retina
+</label>
+<div class='exp' id='exp_11'><b>Đáp án đúng:</b> C<br>Glaucoma là bệnh tăng nhãn áp gây tổn thương thần kinh thị giác. </div></div>
+<div class='q'><b>Câu 42. If a doctor writes a prescription, they ______ antibiotics.</b>
+
+<label id="l_12_A">
+<input type="radio" name="q12" onclick="choose(12,'A','A')">
+A. prescribe
+</label>
+
+<label id="l_12_B">
+<input type="radio" name="q12" onclick="choose(12,'B','A')">
+B. describe
+</label>
+
+<label id="l_12_C">
+<input type="radio" name="q12" onclick="choose(12,'C','A')">
+C. inscribe
+</label>
+
+<label id="l_12_D">
+<input type="radio" name="q12" onclick="choose(12,'D','A')">
+D. subscribe
+</label>
+<div class='exp' id='exp_12'><b>Đáp án đúng:</b> A<br>Prescribe nghĩa là kê đơn thuốc. </div></div>
+<div class='q'><b>Câu 43. The “patella” is the:</b>
+
+<label id="l_13_A">
+<input type="radio" name="q13" onclick="choose(13,'A','A')">
+A. Kneecap
+</label>
+
+<label id="l_13_B">
+<input type="radio" name="q13" onclick="choose(13,'B','A')">
+B. Elbow
+</label>
+
+<label id="l_13_C">
+<input type="radio" name="q13" onclick="choose(13,'C','A')">
+C. Shoulder
+</label>
+
+<label id="l_13_D">
+<input type="radio" name="q13" onclick="choose(13,'D','A')">
+D. Heel
+</label>
+<div class='exp' id='exp_13'><b>Đáp án đúng:</b> A<br>Patella là xương bánh chè. </div></div>
+<div class='q'><b>Câu 44. Which specialist treats disorders of the female reproductive system?</b>
+
+<label id="l_14_A">
+<input type="radio" name="q14" onclick="choose(14,'A','B')">
+A. Nephrologist
+</label>
+
+<label id="l_14_B">
+<input type="radio" name="q14" onclick="choose(14,'B','B')">
+B. Gynecologist
+</label>
+
+<label id="l_14_C">
+<input type="radio" name="q14" onclick="choose(14,'C','B')">
+C. Neurologist
+</label>
+
+<label id="l_14_D">
+<input type="radio" name="q14" onclick="choose(14,'D','B')">
+D. Urologist
+</label>
+<div class='exp' id='exp_14'><b>Đáp án đúng:</b> B<br>Gynecologist là bác sĩ phụ khoa. </div></div>
+<div class='q'><b>Câu 45. A patient who has lost consciousness is considered:</b>
+
+<label id="l_15_A">
+<input type="radio" name="q15" onclick="choose(15,'A','D')">
+A. Inconscious
+</label>
+
+<label id="l_15_B">
+<input type="radio" name="q15" onclick="choose(15,'B','D')">
+B. Disconscious
+</label>
+
+<label id="l_15_C">
+<input type="radio" name="q15" onclick="choose(15,'C','D')">
+C. Imconscious
+</label>
+
+<label id="l_15_D">
+<input type="radio" name="q15" onclick="choose(15,'D','D')">
+D. Unconscious
+</label>
+<div class='exp' id='exp_15'><b>Đáp án đúng:</b> D<br>Unconscious là từ đúng và chuẩn trong y khoa. </div></div>
+<div class='q'><b>Câu 46. Which term describes the “tailbone”?</b>
+
+<label id="l_16_A">
+<input type="radio" name="q16" onclick="choose(16,'A','B')">
+A. Lumbar
+</label>
+
+<label id="l_16_B">
+<input type="radio" name="q16" onclick="choose(16,'B','B')">
+B. Coccyx
+</label>
+
+<label id="l_16_C">
+<input type="radio" name="q16" onclick="choose(16,'C','B')">
+C. Sacrum
+</label>
+
+<label id="l_16_D">
+<input type="radio" name="q16" onclick="choose(16,'D','B')">
+D. Ilium
+</label>
+<div class='exp' id='exp_16'><b>Đáp án đúng:</b> B<br>Coccyx là tên giải phẫu của xương cụt. </div></div>
+<div class='q'><b>Câu 47. A “mammogram” is an X-ray of the:</b>
+
+<label id="l_17_A">
+<input type="radio" name="q17" onclick="choose(17,'A','A')">
+A. Breast
+</label>
+
+<label id="l_17_B">
+<input type="radio" name="q17" onclick="choose(17,'B','A')">
+B. Stomach
+</label>
+
+<label id="l_17_C">
+<input type="radio" name="q17" onclick="choose(17,'C','A')">
+C. Brain
+</label>
+
+<label id="l_17_D">
+<input type="radio" name="q17" onclick="choose(17,'D','A')">
+D. Lungs
+</label>
+<div class='exp' id='exp_17'><b>Đáp án đúng:</b> A<br>Mammogram dùng để chụp và tầm soát ung thư vú. </div></div>
+<div class='q'><b>Câu 48. This drug is used ______ treat high blood pressure.</b>
+
+<label id="l_18_A">
+<input type="radio" name="q18" onclick="choose(18,'A','C')">
+A. with
+</label>
+
+<label id="l_18_B">
+<input type="radio" name="q18" onclick="choose(18,'B','C')">
+B. for
+</label>
+
+<label id="l_18_C">
+<input type="radio" name="q18" onclick="choose(18,'C','C')">
+C. to
+</label>
+
+<label id="l_18_D">
+<input type="radio" name="q18" onclick="choose(18,'D','C')">
+D. by
+</label>
+<div class='exp' id='exp_18'><b>Đáp án đúng:</b> C<br>Used to + V diễn tả mục đích sử dụng. </div></div>
+<div class='q'><b>Câu 49. Which type of muscle is found in the heart?</b>
+
+<label id="l_19_A">
+<input type="radio" name="q19" onclick="choose(19,'A','A')">
+A. Cardiac
+</label>
+
+<label id="l_19_B">
+<input type="radio" name="q19" onclick="choose(19,'B','A')">
+B. Visceral
+</label>
+
+<label id="l_19_C">
+<input type="radio" name="q19" onclick="choose(19,'C','A')">
+C. Skeletal
+</label>
+
+<label id="l_19_D">
+<input type="radio" name="q19" onclick="choose(19,'D','A')">
+D. Smooth
+</label>
+<div class='exp' id='exp_19'><b>Đáp án đúng:</b> A<br>Tim có cơ tim riêng biệt gọi là cardiac muscle. </div></div>
+<div class='q'><b>Câu 50. If a patient is “ambulatory,” they are able to:</b>
+
+<label id="l_20_A">
+<input type="radio" name="q20" onclick="choose(20,'A','A')">
+A. Walk
+</label>
+
+<label id="l_20_B">
+<input type="radio" name="q20" onclick="choose(20,'B','A')">
+B. Sleep
+</label>
+
+<label id="l_20_C">
+<input type="radio" name="q20" onclick="choose(20,'C','A')">
+C. Eat
+</label>
+
+<label id="l_20_D">
+<input type="radio" name="q20" onclick="choose(20,'D','A')">
+D. Speak
+</label>
+<div class='exp' id='exp_20'><b>Đáp án đúng:</b> A<br>Ambulatory nghĩa là có khả năng đi lại. </div></div>
+<div class='q'><b>Câu 51. “Presbycusis” refers to:</b>
+
+<label id="l_21_A">
+<input type="radio" name="q21" onclick="choose(21,'A','D')">
+A. Hair loss due to old age
+</label>
+
+<label id="l_21_B">
+<input type="radio" name="q21" onclick="choose(21,'B','D')">
+B. Vision loss due to old age
+</label>
+
+<label id="l_21_C">
+<input type="radio" name="q21" onclick="choose(21,'C','D')">
+C. Memory loss due to old age
+</label>
+
+<label id="l_21_D">
+<input type="radio" name="q21" onclick="choose(21,'D','D')">
+D. Hearing loss due to old age
+</label>
+<div class='exp' id='exp_21'><b>Đáp án đúng:</b> D<br>Presbycusis là giảm thính lực do tuổi già. </div></div>
+<div class='q'><b>Câu 52. The patient complained ______ chest pain.</b>
+
+<label id="l_22_A">
+<input type="radio" name="q22" onclick="choose(22,'A','A')">
+A. of
+</label>
+
+<label id="l_22_B">
+<input type="radio" name="q22" onclick="choose(22,'B','A')">
+B. in
+</label>
+
+<label id="l_22_C">
+<input type="radio" name="q22" onclick="choose(22,'C','A')">
+C. with
+</label>
+
+<label id="l_22_D">
+<input type="radio" name="q22" onclick="choose(22,'D','A')">
+D. for
+</label>
+<div class='exp' id='exp_22'><b>Đáp án đúng:</b> A<br>Complain of là cụm cố định dùng với triệu chứng. </div></div>
+<div class='q'><b>Câu 53. Passive voice: “The incision ______ by the surgeon.”</b>
+
+<label id="l_23_A">
+<input type="radio" name="q23" onclick="choose(23,'A','A')">
+A. was made
+</label>
+
+<label id="l_23_B">
+<input type="radio" name="q23" onclick="choose(23,'B','A')">
+B. has make
+</label>
+
+<label id="l_23_C">
+<input type="radio" name="q23" onclick="choose(23,'C','A')">
+C. is making
+</label>
+
+<label id="l_23_D">
+<input type="radio" name="q23" onclick="choose(23,'D','A')">
+D. made
+</label>
+<div class='exp' id='exp_23'><b>Đáp án đúng:</b> A<br>Câu bị động quá khứ đơn: was + V3. </div></div>
+<div class='q'><b>Câu 54. Which term describes blue discoloration due to lack of oxygen?</b>
+
+<label id="l_24_A">
+<input type="radio" name="q24" onclick="choose(24,'A','C')">
+A. Erythema
+</label>
+
+<label id="l_24_B">
+<input type="radio" name="q24" onclick="choose(24,'B','C')">
+B. Jaundice
+</label>
+
+<label id="l_24_C">
+<input type="radio" name="q24" onclick="choose(24,'C','C')">
+C. Cyanosis
+</label>
+
+<label id="l_24_D">
+<input type="radio" name="q24" onclick="choose(24,'D','C')">
+D. Pallor
+</label>
+<div class='exp' id='exp_24'><b>Đáp án đúng:</b> C<br>Cyanosis là tím tái do giảm oxy máu. </div></div>
+<div class='q'><b>Câu 55. Which word pairs with “antibiotics” for a patient asking for them?</b>
+
+<label id="l_25_A">
+<input type="radio" name="q25" onclick="choose(25,'A','D')">
+A. Diagnose
+</label>
+
+<label id="l_25_B">
+<input type="radio" name="q25" onclick="choose(25,'B','D')">
+B. Administer
+</label>
+
+<label id="l_25_C">
+<input type="radio" name="q25" onclick="choose(25,'C','D')">
+C. Cure
+</label>
+
+<label id="l_25_D">
+<input type="radio" name="q25" onclick="choose(25,'D','D')">
+D. Request
+</label>
+<div class='exp' id='exp_25'><b>Đáp án đúng:</b> D<br>Request nghĩa là yêu cầu hoặc xin dùng thuốc. </div></div>
+<div class='q'><b>Câu 56. The patient was admitted ______ the hospital.</b>
+
+<label id="l_26_A">
+<input type="radio" name="q26" onclick="choose(26,'A','D')">
+A. in
+</label>
+
+<label id="l_26_B">
+<input type="radio" name="q26" onclick="choose(26,'B','D')">
+B. at
+</label>
+
+<label id="l_26_C">
+<input type="radio" name="q26" onclick="choose(26,'C','D')">
+C. on
+</label>
+
+<label id="l_26_D">
+<input type="radio" name="q26" onclick="choose(26,'D','D')">
+D. to
+</label>
+<div class='exp' id='exp_26'><b>Đáp án đúng:</b> D<br>Admit to + hospital là cấu trúc chuẩn. </div></div>
+<div class='q'><b>Câu 57. A “sedative” is a drug that:</b>
+
+<label id="l_27_A">
+<input type="radio" name="q27" onclick="choose(27,'A','A')">
+A. Calms and relaxes
+</label>
+
+<label id="l_27_B">
+<input type="radio" name="q27" onclick="choose(27,'B','A')">
+B. Stimulates energy
+</label>
+
+<label id="l_27_C">
+<input type="radio" name="q27" onclick="choose(27,'C','A')">
+C. Increases heart rate
+</label>
+
+<label id="l_27_D">
+<input type="radio" name="q27" onclick="choose(27,'D','A')">
+D. Causes vomiting
+</label>
+<div class='exp' id='exp_27'><b>Đáp án đúng:</b> A<br>Sedative là thuốc an thần, giúp thư giãn và giảm kích thích. </div></div>
+<div class='q'><b>Câu 58. Which term describes a disease that cannot be cured?</b>
+
+<label id="l_28_A">
+<input type="radio" name="q28" onclick="choose(28,'A','B')">
+A. Discurable
+</label>
+
+<label id="l_28_B">
+<input type="radio" name="q28" onclick="choose(28,'B','B')">
+B. Incurable
+</label>
+
+<label id="l_28_C">
+<input type="radio" name="q28" onclick="choose(28,'C','B')">
+C. Uncurable
+</label>
+
+<label id="l_28_D">
+<input type="radio" name="q28" onclick="choose(28,'D','B')">
+D. Acurable
+</label>
+<div class='exp' id='exp_28'><b>Đáp án đúng:</b> B<br>Incurable là từ đúng chỉ bệnh không chữa khỏi. </div></div>
+<div class='q'><b>Câu 59. “Alopecia” is the medical term for:</b>
+
+<label id="l_29_A">
+<input type="radio" name="q29" onclick="choose(29,'A','C')">
+A. Nail fungus
+</label>
+
+<label id="l_29_B">
+<input type="radio" name="q29" onclick="choose(29,'B','C')">
+B. Dry skin
+</label>
+
+<label id="l_29_C">
+<input type="radio" name="q29" onclick="choose(29,'C','C')">
+C. Hair loss
+</label>
+
+<label id="l_29_D">
+<input type="radio" name="q29" onclick="choose(29,'D','C')">
+D. Excessive sweating
+</label>
+<div class='exp' id='exp_29'><b>Đáp án đúng:</b> C<br>Alopecia là rụng tóc hoặc hói đầu. </div></div>
+<div class='q'><b>Câu 60. In a triage situation, a life-threatening injury is classified as:</b>
+
+<label id="l_30_A">
+<input type="radio" name="q30" onclick="choose(30,'A','C')">
+A. Non-urgent
+</label>
+
+<label id="l_30_B">
+<input type="radio" name="q30" onclick="choose(30,'B','C')">
+B. Delayed
+</label>
+
+<label id="l_30_C">
+<input type="radio" name="q30" onclick="choose(30,'C','C')">
+C. Emergent / Immediate
+</label>
+
+<label id="l_30_D">
+<input type="radio" name="q30" onclick="choose(30,'D','C')">
+D. Minor
+</label>
+<div class='exp' id='exp_30'><b>Đáp án đúng:</b> C<br>Triage ưu tiên cao nhất cho tình trạng đe dọa tính mạng.</div></div>
+</body></html>
